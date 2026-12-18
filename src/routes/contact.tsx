@@ -110,7 +110,13 @@ function ContactPage() {
           <aside className="border-t border-editorial-ink p-0 pt-8 lg:self-start">
             <Eyebrow>Contact information</Eyebrow>
             <ul className="mt-10 grid gap-8">
-              <Info icon={MapPin} label="Office"><a href="https://maps.google.com/?q=8+Agbaoku+St,+Allen,+Ikeja,+Lagos,+Nigeria" target="_blank" rel="noreferrer" className="hover:text-signal">8 Agbaoku St, Allen,<br />Ikeja, Lagos, Nigeria</a></Info>
+              <Info icon={MapPin} label="Lagos office"><a href="https://maps.google.com/?q=8+Agbaoku+St,+Allen,+Ikeja,+Lagos,+Nigeria" target="_blank" rel="noreferrer" className="hover:text-signal">8 Agbaoku St, Allen,<br />Ikeja, Lagos, Nigeria</a></Info>
+              <Info icon={MapPin} label="Abuja office">
+                2nd Floor, Suite B8C, Platinum, Jahi, Abuja, Nigeria
+              </Info>
+              <Info icon={MapPin} label="Ghana office">
+                No. 5 Norton Crescent, behind Fiesta Royal Hotel, North Dzorwulu, Accra, Ghana
+              </Info>
               <Info icon={Phone} label="Phone"><a href="tel:+2348066659119" className="block hover:text-signal">+234 (0) 806 665 9119</a><a href="tel:+2349010010540" className="block hover:text-signal">+234 (0) 90 1001 0540</a></Info>
               <Info icon={Mail} label="Email"><a href="mailto:sales@fastspeedsolutions.com" className="break-all hover:text-signal">sales@fastspeedsolutions.com</a></Info>
               <Info icon={Clock} label="Business hours"><span className="block">Mon – Fri: 8:00 AM – 6:00 PM</span><span className="block">Saturday: 9:00 AM – 2:00 PM</span><span className="block text-editorial-ink/50">Sunday: Closed</span></Info>
